@@ -1,0 +1,20 @@
+{
+  "name": "SVN Inventory — Shiv Vatika Nursery",
+  "short_name": "SVN Inventory",
+  "description": "Shiv Vatika Nursery — Plant, Gamla & Dava Inventory Management",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#163a20",
+  "theme_color": "#1a4a1a",
+  "lang": "hi",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "categories": ["business", "productivity"],
+  "screenshots": []
+}
